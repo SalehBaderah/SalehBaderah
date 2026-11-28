@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./imgs/saleh-github-banner.gif" width="100%" alt="Welcome to Saleh's GitHub" />
-</p>
+<a href="https://salehbaderah.dev/">
+  <img src="./imgs/saleh-github-banner.svg" width="100%" alt="Welcome to Saleh's GitHub. Saleh Baderah, computer engineer working in AI and machine learning. Visit portfolio.">
+</a>
 
 <h2 align="center"><img src="./imgs/img6.png" width="25" alt="" /> <em>About me</em></h2>
 
